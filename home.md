@@ -4,6 +4,6 @@ Welcome to the contrast-agnostic-softseg-spinalcord wiki!
 
 `X.Y`
 
-- `X`: major changes: major change of training ecosystem (eg: ivadomed --> MONAI), 
+- `X`: major changes: major change of training ecosystem (eg: ivadomed --> MONAI)
 - `Y`: minor changes: adding dataset
 
